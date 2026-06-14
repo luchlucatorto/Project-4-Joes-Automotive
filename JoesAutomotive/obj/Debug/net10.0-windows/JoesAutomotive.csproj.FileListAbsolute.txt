@@ -1,0 +1,16 @@
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\bin\Debug\net10.0-windows\JoesAutomotive.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\bin\Debug\net10.0-windows\JoesAutomotive.deps.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\bin\Debug\net10.0-windows\JoesAutomotive.runtimeconfig.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\bin\Debug\net10.0-windows\JoesAutomotive.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\bin\Debug\net10.0-windows\JoesAutomotive.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.Form1.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.csproj.GenerateResource.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.AssemblyInfoInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.AssemblyInfo.cs
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.csproj.CoreCompileInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\refint\JoesAutomotive.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\JoesAutomotive.genruntimeconfig.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\JoesAutomotive\JoesAutomotive\obj\Debug\net10.0-windows\ref\JoesAutomotive.dll
